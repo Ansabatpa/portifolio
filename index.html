@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Ansab A – AI & Cybersecurity Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-text">Mohammed Ansab A</span>
+      </div>
+      <button class="nav-toggle" id="navToggle">
+        <span class="hamburger"></span>
+      </button>
+      <div class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <!-- Profile Picture -->
+      <div class="profile-picture">
+        <img src="po.jpg" alt="Mohammed Ansab A" id="profileImg" />
+        <div class="profile-ring"></div>
+      </div>
+      
+      <h1 class="hero-title">Mohammed Ansab A</h1>
+      <p class="hero-subtitle">AI Enthusiast | Machine Learning Developer | Cybersecurity Researcher</p>
+      <p class="hero-description">
+        Building intelligent systems to detect fraud, cyberbullying, and network intrusions.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+      </div>
+      <div class="social-links">
+        <a href="https://github.com/Ansabatpa" target="_blank" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/ansabali007" target="_blank" title="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://www.instagram.com/ansab._17" target="_blank" title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="mailto:mohammedansab650@gmail.com" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <p>Scroll to explore</p>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2>About Me</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            I'm a passionate Computer Science student at <strong>P A College of Engineering</strong>, 
+            pursuing my degree under <strong>Visvesvaraya Technological University (VTU)</strong>. 
+            Currently in my <strong>4th year (7th semester)</strong>, I specialize in machine learning 
+            and cybersecurity applications.
+          </p>
+          <p>
+            My journey has been driven by a fascination with building intelligent systems that solve 
+            real-world problems. From detecting cyberbullying and fraudulent transactions to identifying 
+            network intrusions, I love leveraging AI and data science to create impact. Beyond traditional 
+            development, I explore emerging technologies like game development with Unreal Engine and IoT 
+            with Node-RED.
+          </p>
+          <p>
+            When I'm not coding, I'm learning something new, contributing to open-source projects, or 
+            working on side projects that challenge my skills and expand my horizons.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <h3>3+</h3>
+            <p>Major Projects</p>
+          </div>
+          <div class="stat">
+            <h3>9</h3>
+            <p>Technical Skills</p>
+          </div>
+          <div class="stat">
+            <h3>4</h3>
+            <p>Years Learning</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Projects</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+        
+        <!-- Project 1 - Clickable Card -->
+        <article class="project-card" onclick="openProject('https://github.com/Ansabatpa/cyberbullying-detection')">
+          <div class="project-header">
+            <h3>Cyberbullying Detection</h3>
+            <div class="github-icon">
+              <i class="fab fa-github"></i>
+            </div>
+          </div>
+          <p class="project-description">
+            An AI-powered machine learning system that detects and classifies cyberbullying content 
+            in social media texts using advanced NLP techniques.
+          </p>
+          <div class="project-tech">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">NLP</span>
+            <span class="tech-badge">scikit-learn</span>
+            <span class="tech-badge">Machine Learning</span>
+          </div>
+          <div class="project-footer">
+            <p><strong>Key Learning:</strong> Mastered advanced NLP preprocessing, text classification, and model evaluation techniques.</p>
+            <div class="project-link-wrapper">
+              <span class="view-repo">Click to View Repository →</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 - Clickable Card -->
+        <article class="project-card" onclick="openProject('https://github.com/Ansabatpa/upi-fraud-detection')">
+          <div class="project-header">
+            <h3>UPI Fraud Detection</h3>
+            <div class="github-icon">
+              <i class="fab fa-github"></i>
+            </div>
+          </div>
+          <p class="project-description">
+            A robust ML application that identifies fraudulent UPI transactions using advanced 
+            feature engineering and classification algorithms.
+          </p>
+          <div class="project-tech">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Pandas</span>
+            <span class="tech-badge">Data Analysis</span>
+            <span class="tech-badge">scikit-learn</span>
+          </div>
+          <div class="project-footer">
+            <p><strong>Key Learning:</strong> Gained expertise in handling class imbalance and processing real-world financial data.</p>
+            <div class="project-link-wrapper">
+              <span class="view-repo">Click to View Repository →</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 - Clickable Card -->
+        <article class="project-card" onclick="openProject('https://github.com/Ansabatpa/NETID')">
+          <div class="project-header">
+            <h3>Network Intrusion Detection (NETID)</h3>
+            <div class="github-icon">
+              <i class="fab fa-github"></i>
+            </div>
+          </div>
+          <p class="project-description">
+            A cybersecurity project that detects network intrusions and anomalies using machine 
+            learning models to classify network traffic patterns.
+          </p>
+          <div class="project-tech">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Network Security</span>
+            <span class="tech-badge">Data Science</span>
+            <span class="tech-badge">ML</span>
+          </div>
+          <div class="project-footer">
+            <p><strong>Key Learning:</strong> Developed deep understanding of network security and anomaly detection algorithms.</p>
+            <div class="project-link-wrapper">
+              <span class="view-repo">Click to View Repository →</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <h2>Technical Skills</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+        
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Python</span>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-level" data-skill="90"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Machine Learning</span>
+            <span class="skill-percent">88%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-level" data-skill="88"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Java</span>
+            <span class="skill-percent">85%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-level" data-skill="85"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">HTML/CSS</span>
+            <span class="skill-percent">85%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-level" data-skill="85"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">C/C++</span>
+            <span class="skill-percent">80%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-level" data-skill="80"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-percent">75%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-level" data-skill="75"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">React</span>
+            <span class="skill-percent">70%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-level" data-skill="70"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Node-RED</span>
+            <span class="skill-percent">70%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-level" data-skill="70"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Unreal Engine</span>
+            <span class="skill-percent">65%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-level" data-skill="65"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Get In Touch</h2>
+        <div class="section-line"></div>
+      </div>
+      <p class="contact-intro">
+        Have an interesting project or want to collaborate? I'd love to hear from you!
+      </p>
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:mohammedansab650@gmail.com">mohammedansab650@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-github"></i>
+            <div>
+              <h4>GitHub</h4>
+              <p><a href="https://github.com/Ansabatpa" target="_blank">github.com/Ansabatpa</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-linkedin"></i>
+            <div>
+              <h4>LinkedIn</h4>
+              <p><a href="https://www.linkedin.com/in/ansabali007" target="_blank">linkedin.com/in/ansabali007</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-instagram"></i>
+            <div>
+              <h4>Instagram</h4>
+              <p><a href="https://www.instagram.com/ansab._17" target="_blank">@Ansab._17</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-graduation-cap"></i>
+            <div>
+              <h4>Education</h4>
+              <p>P A College of Engineering, VTU (4th Year, 7th Sem)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Mohammed Ansab A. All rights reserved.</p>
+      <p>Designed & Built with <i class="fas fa-heart"></i> using HTML, CSS & JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
